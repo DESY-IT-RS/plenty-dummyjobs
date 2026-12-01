@@ -1,0 +1,31 @@
+[project]
+name = "plenty_dummyjobs"
+version = "0.0.0"
+description = "plenty_dummyjobs - spawn dummyjobs to the cluster"
+requires-python = ">=3.9"
+
+dependencies = []
+
+[tool.setuptools]
+py-modules = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.bumpversion]
+commit = true
+tag = true
+
+[project.optional-dependencies]
+bump = [
+	"bump-my-version==1.6.1",
+]
+test = [
+	#"pytest==8.3.5",
+	#"time-machine==2.16.0",
+]
+dev = [
+    "plenty_dummyjobs[bump,test]",
+]
+
