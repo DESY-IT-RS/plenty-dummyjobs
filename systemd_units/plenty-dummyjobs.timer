@@ -1,0 +1,9 @@
+[Unit]
+Description=start a dummy job on the cluster
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=60m
+
+[Install]
+WantedBy=timers.target

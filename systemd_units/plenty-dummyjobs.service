@@ -1,0 +1,11 @@
+[Unit]
+Description=start a dummyjob on the cluster
+
+[Service]
+Type=oneshot
+ExecStart=bash -c "python /var/spool/plenty-dummyjobs/render_dummyjob.py > dummyjob.sub && condor_submit dummyjob.sub"
+WorkingDirectory=/var/spool/plenty-dummyjobs/
+User=submit
+
+[Install]
+WantedBy=multi-user.target
