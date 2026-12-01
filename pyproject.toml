@@ -1,6 +1,6 @@
 [project]
 name = "plenty_dummyjobs"
-version = "0.0.0"
+version = "0.0.1"
 description = "plenty_dummyjobs - spawn dummyjobs to the cluster"
 requires-python = ">=3.9"
 
